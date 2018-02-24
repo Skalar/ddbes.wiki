@@ -1,13 +1,23 @@
 ```javascript
+import {Aggregate} from 'ddbes'
+
 class ApplicationSettings extends Aggregate {
   static function reducer(state = {}, event, commit) {
     switch (event.type) {
       case 'DebugModeEnabled': {
-        return {...state, debugMode: true, updatedAt: commit.committedAt}
+        return {
+          ...state,
+          debugMode: true,
+          updatedAt: commit.committedAt
+        }
       }
 
       case 'DebugModeDisabled': {
-        return {...state, debugMode: false, updatedAt: commit.committedAt}
+        return {
+          ...state,
+          debugMode: false,
+          updatedAt: commit.committedAt
+        }
       }
 
       default: return state
