@@ -1,4 +1,8 @@
 ```js
+import ddbes from 'ddbes'
+
+ddbes.config.update({tableName: 'myapp-commits'})
+
 async function setup() {
   await ddbes.dynamodb.createTable({
     tableReadCapacity: 5,
