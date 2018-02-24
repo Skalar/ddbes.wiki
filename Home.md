@@ -7,4 +7,4 @@
 * [Aggregate with key schema (multi instance)](multi-instance-aggregate)
 * [Manage dynamodb table](manage-dynamodb-table)
 * [Mutating commits in the store](mutating-commits-in-the-store)
-* [Aggregate command in separate file(s)](attach-commands-to-aggregate)
+* [Aggregate commands in separate file(s)](aggregate-commands-in-separate-files)
