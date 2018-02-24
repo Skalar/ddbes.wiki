@@ -1,3 +1,3 @@
 ### Usage examples
 
-[Mutating commits in the store (dynamodb)](mutating-commits-in-the-store)
+[Mutating commits in the store](mutating-commits-in-the-store)
