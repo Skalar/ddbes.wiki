@@ -8,5 +8,5 @@ class MyAggregate extends Aggregate {
 
 Object.assign(MyAggregate.prototype, commands)
 
-module.exports = MyAggregate
+export default MyAggregate
 ```
